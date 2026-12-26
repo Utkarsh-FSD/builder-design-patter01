@@ -14,6 +14,12 @@ An existing travel application contains a `TravelBooking` class with the followi
 
 Because other modules depend on it, `TravelBooking` must remain unchanged. This project introduces a separate supporting class (`TravelBookingBuilder`) so developers can configure booking details in a readable sequence and generate multiple distinct `TravelBooking` objects cleanly.
 
+## How to Run
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Utkarsh-FSD/builder-design-patter01.git](https://github.com/Utkarsh-FSD/builder-design-patter01.git)
+
 ## Project Structure
 ```text
 builder design patter01/
